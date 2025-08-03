@@ -1,0 +1,82 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    max-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right bottom, #4757c2,#4a7c60);
+
+}
+.container{
+    border: 0.5px solid #fff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    box-shadow: 8px 8px 8px #909090;
+}
+.container h1{
+    font-size: 1.4rem;
+    margin-block: 8px; 
+}
+.inputBox{
+    position: relative;
+}
+.inputBox span{
+    position: absolute;
+    top: 16px;
+    right: 6px;
+    color: #7b7979;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 2;
+}
+.passBox{
+    background-color: #fff;
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 300px;
+    font-size: 20px;
+    border-radius: 8px;
+    margin-block: 8px;
+    text-overflow: ellipsis;
+
+}
+.row{
+    display: flex;
+    margin-block: 8px;
+    color: #fff;
+}
+.row p,.row label{
+    flex-basis: 100%;
+    font-size: 18px; 
+}
+.row input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+}
+.genBtn{
+    border: none;
+    outline: none;
+    background-color: #273a97;
+    padding: 12px 24px;
+    color: #fff;
+    font-size: 18px;
+    margin-block: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 6px;
+    
+
+}
